@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:24:52+00:00",
+  "updated": "2026-12-18T18:05:36+00:00",
   "unit": "USD, 32GB (2x16GB) DDR5 kit",
   "sources": {
     "newegg": {
@@ -10,60 +10,60 @@
     },
     "amazon": {
       "cheapest": 479.99,
-      "median": 534.5,
+      "median": 517.0,
       "count": 16,
       "cheapest_title": "Lexar Thor Z RGB DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL38 DRAM 288-Pin UDIMM",
-      "cheapest_url": "https://www.amazon.com/Lexar-2x16GB-6000MHz-288-Pin-UDIMM/dp/B0GSR1M4ZJ/ref=sr_1_5?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-5",
+      "cheapest_url": "https://www.amazon.com/Lexar-2x16GB-6000MHz-288-Pin-UDIMM/dp/B0GSR1M4ZJ/ref=sr_1_2?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-2",
       "kits": [
         {
           "price": 479.99,
           "title": "Lexar Thor Z RGB DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL38 DRAM 288-Pin UDIMM",
-          "url": "https://www.amazon.com/Lexar-2x16GB-6000MHz-288-Pin-UDIMM/dp/B0GSR1M4ZJ/ref=sr_1_5?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-5"
+          "url": "https://www.amazon.com/Lexar-2x16GB-6000MHz-288-Pin-UDIMM/dp/B0GSR1M4ZJ/ref=sr_1_2?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-2"
         },
         {
           "price": 479.99,
-          "title": "Timetec 32GB KIT(2x16GB) DDR5 5600MHz PC5-44800 Unbuffered Non-ECC 1.1V CL46 1Rx8 Sinlge Rank 288 Pin UDIMM Desktop Memory RAM Module Upgrade",
-          "url": "https://www.amazon.com/Timetec-Unbuffered-Non-ECC-Desktop-Upgrade/dp/B0D1JST6PB/ref=sr_1_13?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-13"
+          "title": "CORSAIR Vengeance SODIMM DDR5 RAM 32GB (1x32GB) Up to 5600MHz CL48 Intel XMP 3.0 Desktop Computer Memory - Black (CMSX32GX5M1A5600C48)",
+          "url": "https://www.amazon.com/CORSAIR-Vengeance-5600MHz-Compatible-Computer/dp/B0D33THVDL/ref=sr_1_9?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-9"
         },
         {
           "price": 484.99,
           "title": "CORSAIR Vengeance RS DDR5 32GB (2 x 16GB) Up to 6000MHz AMD Intel RAM",
-          "url": "https://www.amazon.com/CORSAIR-Vengeance-6000MHz-Compatible-CML32GX5M2D6000Z38/dp/B0HC887B5X/ref=sr_1_1?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-1"
+          "url": "https://www.amazon.com/CORSAIR-Vengeance-6000MHz-Compatible-CML32GX5M2D6000Z38/dp/B0HC887B5X/ref=sr_1_1?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-1"
         },
         {
           "price": 489.99,
           "title": "Patriot Viper Venom DDR5 RAM 32GB (2X16GB) 6000MHz CL30 Desktop Memory",
-          "url": "https://www.amazon.com/Patriot-2X16GB-6000MT-Desktop-Memory/dp/B0D4NLSP87/ref=sr_1_2?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-2"
+          "url": "https://www.amazon.com/Patriot-2X16GB-6000MT-Desktop-Memory/dp/B0D4NLSP87/ref=sr_1_3?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-3"
+        },
+        {
+          "price": 494.99,
+          "title": "CORSAIR VENGEANCE RGB RS DDR5 32GB (2 x 16GB) Up To 6000MHz AMD INTEL RAM",
+          "url": "https://www.amazon.com/CORSAIR-VENGEANCE-6000MHz-Compatible-CMG32GX5M2D6000Z38/dp/B0HC453DG1/ref=sr_1_5?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-5"
         },
         {
           "price": 497.0,
           "title": "Samsung 32GB DDR5 4800MHz PC5-38400 CL40 UDIMM 2Rx8 Dual Rank 1.1V Non-ECC DIMM 288-Pin Desktop Computer RAM Memory",
-          "url": "https://www.amazon.com/Samsung-4800MHz-PC5-38400-Non-ECC-Computer/dp/B0DTJHGH4G/ref=sr_1_3?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-3"
+          "url": "https://www.amazon.com/Samsung-4800MHz-PC5-38400-Non-ECC-Computer/dp/B0DTJHGH4G/ref=sr_1_4?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-4"
         },
         {
-          "price": 499.97,
-          "title": "Silicon Power DDR5 32GB (2x16GB) Value Gaming 6000MT/s (PC5-48000) 288-pin CL36 1.35V UDIMM Desktop Memory Module RAM SP032GXLWU60FFDJ",
-          "url": "https://www.amazon.com/Silicon-Power-PC5-48000-288-pin-SP032GXLWU60FFDJ/dp/B0FMF5BD4R/ref=sr_1_8?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-8"
+          "price": 499.0,
+          "title": "G.SKILL Ripjaws S5 Series DDR5 RAM (Intel XMP 3.0 & AMD EXPO) 32GB (2x16GB) Up to 6000MT/s* CL36-36-36-96 1.35V Desktop Computer Memory U-DIMM - Matte Black (F5-6000J3636F16GX2-RS5K)",
+          "url": "https://www.amazon.com/G-SKILL-Ripjaws-CL36-36-36-96-Desktop-Computer/dp/B0C4G6PN9G/ref=sr_1_13?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-13"
         },
         {
-          "price": 499.99,
-          "title": "Patriot Viper Elite 5 DDR5 RAM 32GB (2X16GB) 6000MT/s CL30 Desktop Memory",
-          "url": "https://www.amazon.com/Patriot-2X16GB-Desktop-Memory-KitCompatible/dp/B0DPR9ZDRM/ref=sr_1_7?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-7"
+          "price": 504.99,
+          "title": "CORSAIR VENGEANCE RGB RS DDR5 32GB (2 x 16GB) Up To 6000MHz AMD INTEL RAM",
+          "url": "https://www.amazon.com/CORSAIR-Vengeance-6000MHz-CL36-44-44-96-Computer/dp/B0GGJ79NR3/ref=sr_1_6?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-6"
         },
         {
           "price": 529.0,
           "title": "G.SKILL Flare X5 Series DDR5 RAM (AMD EXPO & Intel XMP 3.0) 32GB (2x16GB) Up to 6000MT/s* CL36-36-36-96 1.35V Desktop Computer Memory U-DIMM - Matte Black (F5-6000J3636F16GX2-FX5)",
-          "url": "https://www.amazon.com/G-Skill-288-Pin-CL36-36-36-96-Channel-F5-6000J3636F16GX2-FX5/dp/B0BFGB2D2Z/ref=sr_1_6_mod_primary_new?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=8-6"
+          "url": "https://www.amazon.com/G-Skill-288-Pin-CL36-36-36-96-Channel-F5-6000J3636F16GX2-FX5/dp/B0BFGB2D2Z/ref=sr_1_8?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-8"
         },
         {
           "price": 539.99,
-          "title": "TEAMGROUP T-Force Vulcan DDR5 32GB (2x16GB) 6000MHz (PC5-48000) CL38 Desktop Memory Module Ram (Black) for Chipset 600 700 Series XMP 3.0 Ready - FLBD532G6000HC38ADC01",
-          "url": "https://www.amazon.com/TEAMGROUP-T-Force-6000MHz-PC5-48000-Desktop/dp/B0BNTRRLYP/ref=sr_1_9?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-9"
-        },
-        {
-          "price": 576.27,
-          "title": "Crucial Pro 32GB DDR5 RAM Kit (2x16GB), 5600MHz (or 5200MHz or 4800MHz) Desktop Memory UDIMM 288-pin, Compatible with 13th Gen Intel Core and AMD Ryzen 7000 - CP2K16G56C46U5",
-          "url": "https://www.amazon.com/Crucial-2x16GB-5600MT-Desktop-CP2K16G56C46U5/dp/B0C2B7W1W4/ref=sr_1_12?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-12"
+          "title": "G.SKILL Flare X5 Series DDR5 RAM (AMD Expo) 32GB (1x32GB) Up to 6000MT/s* CL38-48-48-96 1.25V Desktop Computer Memory U-DIMM - Matte Black (F5-6000J3848D32GX1-FX5)",
+          "url": "https://www.amazon.com/G-SKILL-1x32GB-CL38-48-48-96-Desktop-Computer/dp/B0GKQSR38M/ref=sr_1_15?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-15"
         }
       ]
     },
@@ -83,5 +83,5 @@
   "best_price": 479.99,
   "best_source": "amazon",
   "best_title": "Lexar Thor Z RGB DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL38 DRAM 288-Pin UDIMM",
-  "best_url": "https://www.amazon.com/Lexar-2x16GB-6000MHz-288-Pin-UDIMM/dp/B0GSR1M4ZJ/ref=sr_1_5?dib=eyJ2IjoiMSJ9.iRi_3oFKCuIJRdn2kKnkicAjDg5kj_FMM7fDF8w0YAVodm-mC1I6wq-KOgW8m5uHLKm9e6KZQF5Fs_53_Kpg1fngerEMO_aMOwgsY5LoECD0lqS864wTc22WWNu7drog-uYMcw1-Dd1lwuMsACh78WFTCJ5pgQTBeQs4YlbYCVuzQY6X8CAmvTG6iIGhUClfYcheFme-dWbicLU3WpHSv91IuroS-79ALxaKikL1ApM.HT43U0IiWuiXUB87fqrKD_APyM1sVdROCvKeeXi79SY&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797531892&sr=8-5"
+  "best_url": "https://www.amazon.com/Lexar-2x16GB-6000MHz-288-Pin-UDIMM/dp/B0GSR1M4ZJ/ref=sr_1_2?dib=eyJ2IjoiMSJ9.Dke32kO1Lkzw4D879SVv5La8kty25BZbvPAhFULJOG7_G-DWspDsarAt-K63-mQR_uSoKAe_IdtTNgYfAikvgDdNhTBiJyBax0eeAdjX13jGj5tPS6ZwL1Sc4FYxJkquEOypg64vNY3cHx4em5l8r_7IZPxBE50p1SL4rBVxLUvltRjXkqjycNH4G2taWu1ia_soLB-30YnwLC8peflK0hAFrLPxx13cv8xyYQdDieg.IiJgJ62vxMuJQx1taLINxTTfJIiWjWe01NoPuqcx4kU&dib_tag=se&keywords=32gb+ddr5+ram+desktop&qid=1797617137&sr=8-2"
 }
