@@ -1402,5 +1402,11 @@
     "source": "amazon",
     "cheapest": 479.99,
     "median": 544.99
+  },
+  {
+    "date": "2026-12-24",
+    "source": "amazon",
+    "cheapest": 479.99,
+    "median": 579.99
   }
 ]
